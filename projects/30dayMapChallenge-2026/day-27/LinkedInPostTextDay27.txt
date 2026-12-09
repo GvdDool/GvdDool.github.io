@@ -1,0 +1,21 @@
+Day 27 of #30DayMapChallenge: New Tool 🗺️
+
+I took RustGIS for a spin today. It's an open-source GIS written in pure Rust, and it runs in the browser at web.rustgis.app, so I had a 1 km buffer around Manhattan over USGS imagery without launching a heavy desktop GUI in seconds, and rebuilding the map (used in day 18) was a walk in the park.
+ 
+What stood out:
+ 🔹 A modern interface with a ribbon (Home, Data, Style, Analyze…) that anyone coming from ArcGIS or QGIS will find familiar
+ 🔹 An AI Assistant built in (v0.8.0 now lets it see your map), and every action is a command you can script
+ 🔹 Fully open source and community-driven (300+ PRs from 20 contributors in this release)
+ 
+Open, community-built tools are how geospatial operations reach more people. I'll be following this project closely, especially how reliable and stable the AI-driven processes are and whether the techniques are applied correctly. AI can do a lot, but it also makes mistakes, and in spatial analysis, those need to be caught early.
+ 
+Thanks to Qiusheng Wu and the contributors 👏
+ 
+🔗 web.rustgis.app
+
+🗺️ Want to see the other days of the challenge? The full collection is here:
+https://lnkd.in/eNj72eE8
+
+Follow me, Gijs van den Dool, for more on geospatial data, Earth observation, and Environmental Science.
+
+#GIS #Geospatial #OpenSource #Rust #RustGIS #30DayMapChallenge

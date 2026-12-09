@@ -1,0 +1,18 @@
+#30DayMapChallenge
+🗺️ 𝗗𝗮𝘆 𝟮𝟭: 𝗔 𝗠𝗶𝘀𝘀𝗶𝗻𝗴 𝗠𝗮𝗽 𝗶𝗻 𝘁𝗵𝗲 𝗠𝗮𝗽𝗽𝗶𝗻𝗴 𝗖𝗵𝗮𝗹𝗹𝗲𝗻𝗴𝗲
+Today’s topic is OpenStreetMap, but instead of building a one-off map just for today, I looked back at my repository. Turns out: 10 out of my 22 maps so far (45%) are already powered by OpenStreetMap data.
+ 
+Rather than treating OSM as a single prompt, it has been the (analytical) backbone across the entire challenge:
+ 🇫🇷 -🔥 𝗦𝗮𝘂𝗺𝗼𝘀 𝗪𝗶𝗹𝗱𝗳𝗶𝗿𝗲 (𝗗𝗮𝘆𝘀 𝟬𝟭–𝟬𝟯): 3 maps on emergency fire response using Overpass & OSMnx for towers, firebreaks, and response isochrones.
+ 🇫🇷 - 🌃 𝗣𝗮𝗿𝗶𝘀 𝗨𝗿𝗯𝗮𝗻 𝗠𝗮𝘁𝗿𝗶𝘅 (𝗗𝗮𝘆𝘀 𝟬𝟳–𝟬𝟵 & 𝟭𝟰): 4 maps on Parisian form, night light emissions, car-free transit, density thresholds, and a 1:1 Borgesian cartographic representation.
+ 🇺🇳 - 🤝 𝗡𝗶𝗴𝗲𝗿𝗶𝗮 & 𝗖𝗮𝗺𝗲𝗿𝗼𝗼𝗻 (𝗗𝗮𝘆 𝟭𝟲): 1 map supporting UN Mappers and the HOT Tasking Manager via live Overpass queries for roads and villages.
+ 🇺🇸 - 🚶 𝗠𝗮𝗻𝗵𝗮𝘁𝘁𝗮𝗻 (𝗗𝗮𝘆 𝟭𝟴): 1 map modelling walking sheds to 843 subway entrances to identify transit deserts via OSMnx.
+ 🇳🇱 - ☕ 𝗨𝘁𝗿𝗲𝗰𝗵𝘁 (𝗗𝗮𝘆 𝟭𝟵): 1 map integrating canal waterways and road grids under an atmospheric Gaussian coffee roasting plume.
+ 
+Open-access geospatial data maintained by a global community of volunteers isn’t just a theme for a day — it’s infrastructure for open science and spatial analysis every single day.
+ 
+Huge thanks to the global OpenStreetMap community and every contributor keeping the data current, and a shout-out to the Humanitarian OpenStreetMap Team for continuing to map the unmapped!
+ 
+Full map collection (updated as the challenge continues): https://lnkd.in/eNj72eE8
+
+#GIS #OpenStreetMap #Python #DataVisualization #Cartography

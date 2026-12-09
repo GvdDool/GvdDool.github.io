@@ -179,6 +179,98 @@
             opacity: 0.6;
         }
 
+        .card-code-note {
+            margin: 0.75rem 0 0;
+            font-size: 0.8rem;
+            color: var(--color-text-secondary);
+            line-height: 1.4;
+        }
+
+        .card-code-note a {
+            color: var(--color-accent);
+            font-weight: 600;
+            text-decoration: underline;
+        }
+
+        .card-code-note span {
+            opacity: 0.8;
+        }
+
+        .card-post-details {
+            margin-top: 0.65rem;
+            border-top: 1px solid var(--color-border);
+            padding-top: 0.65rem;
+        }
+
+        .card-post-details summary {
+            cursor: pointer;
+            font-size: 0.825rem;
+            font-weight: 600;
+            color: var(--color-text-primary);
+            list-style: none;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            user-select: none;
+        }
+
+        .card-post-details summary::-webkit-details-marker {
+            display: none;
+        }
+
+        .card-post-details summary::after {
+            content: "+";
+            font-size: 1rem;
+            color: var(--color-accent);
+            transition: transform 0.2s ease;
+        }
+
+        .card-post-details[open] summary::after {
+            content: "\2212";
+        }
+
+        .card-post-body {
+            margin-top: 0.75rem;
+            padding: 0.85rem;
+            background-color: var(--color-bg-secondary);
+            border-radius: 8px;
+            font-size: 0.85rem;
+            line-height: 1.55;
+            color: var(--color-text-secondary);
+        }
+
+        .card-post-body p {
+            margin: 0 0 0.6rem;
+        }
+
+        .card-post-body p:last-child {
+            margin-bottom: 0;
+        }
+
+        .card-post-body ul {
+            margin: 0.4rem 0 0.6rem 1.1rem;
+            padding: 0;
+        }
+
+        .card-post-body li {
+            margin-bottom: 0.35rem;
+        }
+
+        .card-post-body a {
+            color: var(--color-accent);
+            text-decoration: underline;
+        }
+
+        .card-badge-inline {
+            position: static;
+            align-self: flex-start;
+            margin-bottom: 0.85rem;
+            background: var(--color-bg-secondary);
+            color: var(--color-text-primary);
+            border: 1px solid var(--color-border);
+            backdrop-filter: none;
+        }
+
         @media (max-width: 640px) {
             .gallery-grid {
                 grid-template-columns: 1fr;
@@ -239,10 +331,306 @@
             <div class="section-container">
                 <div class="section-header" style="margin-bottom: 1rem;">
                     <span class="section-label">Gallery / 2026 Collection</span>
-                    <h2 class="section-title">Map Entries (Days 01–22)</h2>
+                    <h2 class="section-title">Map Entries (Days 01–30)</h2>
                 </div>
 
                 <div class="gallery-grid">
+
+                    <!-- Day 30 Card (Placeholder) -->
+                    <article class="gallery-card" style="border: 2px dashed var(--color-border); background: rgba(243, 241, 236, 0.35);">
+                        <div class="card-body">
+                            <span class="card-badge card-badge-inline">Day 30 &bull; Pen &amp; Paper</span>
+                            <h3 class="card-title">Pen &amp; Paper (Coming Soon)</h3>
+                            <p class="card-desc">Day 30 map entry &mdash; will be published shortly.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Pen &amp; Paper</span>
+                                <span class="card-tag">Coming Soon</span>
+                            </div>
+                            <div class="card-actions">
+                                <span class="btn-code" style="opacity: 0.6; cursor: not-allowed; pointer-events: none;">Publishing Soon</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Day 29 Card -->
+                    <article class="gallery-card">
+                        <div class="card-image-wrap">
+                            <img src="day-28/images/F06-mature-tree-crown-raster.png"
+                                alt="Day 29: 10m Mature Tree Crown Raster" loading="lazy">
+                            <span class="card-badge">Day 29 &bull; Rasters</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">Mature Tree Crown Raster (see Day 28)</h3>
+                            <p class="card-desc">10m mature tree-crown raster combining Meta's 1m Canopy Height (&ge; 6m) with a Sentinel-2 summer NDVI composite (&ge; 0.35) in Google Earth Engine, overlaid on Bruges' H3 grid and waterways.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Rasters</span>
+                                <span class="card-tag">Google Earth Engine</span>
+                                <span class="card-tag">Sentinel-2</span>
+                                <span class="card-tag">Meta Canopy</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="day-28/images/F06-mature-tree-crown-raster.png" target="_blank"
+                                    class="btn-live">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                        <circle cx="8.5" cy="8.5" r="1.5" />
+                                        <polyline points="21 15 16 10 5 21" />
+                                    </svg>
+                                    View Image
+                                </a>
+                                <a href="https://github.com/GvdDool/GvdDool.github.io/blob/main/projects/30dayMapChallenge-2026/day-28/README.md"
+                                    target="_blank" rel="noopener noreferrer" class="btn-code">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                        <polyline points="14 2 14 8 20 8" />
+                                        <line x1="16" y1="13" x2="8" y2="13" />
+                                        <line x1="16" y1="17" x2="8" y2="17" />
+                                    </svg>
+                                    Read README
+                                </a>
+                            </div>
+                            <p class="card-code-note">
+                                Code: <a href="https://gist.github.com/GvdDool/91382372f992466b39f59814b4bd17e8"
+                                    target="_blank" rel="noopener noreferrer">View Notebook Gist</a>
+                                <span>(warning: long code)</span>
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Day 28 Card -->
+                    <article class="gallery-card">
+                        <div class="card-image-wrap">
+                            <img src="day-28/images/F09-How-Neighbourhoods-Feel-hero.png"
+                                alt="Day 28: How a Neighbourhood Feels" loading="lazy">
+                            <span class="card-badge">Day 28 &bull; Senses: Feeling</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">How a Neighbourhood Feels</h3>
+                            <p class="card-desc">Dual-axis proof of concept comparing spatial green supply (Konijnendijk's 3-30-300) against 30-minute tranquil-green immersion across Bruges, Montpellier, Annecy, and Arcueil-Cachan.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Senses: Feeling</span>
+                                <span class="card-tag">Long Read</span>
+                                <span class="card-tag">Urban Greening</span>
+                                <span class="card-tag">H3 / OSMnx</span>
+                                <span class="card-tag">Python</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="day-28/images/F09-How-Neighbourhoods-Feel-hero.png" target="_blank"
+                                    class="btn-live">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                        <circle cx="8.5" cy="8.5" r="1.5" />
+                                        <polyline points="21 15 16 10 5 21" />
+                                    </svg>
+                                    View Image
+                                </a>
+                                <a href="https://github.com/GvdDool/GvdDool.github.io/blob/main/projects/30dayMapChallenge-2026/day-28/README.md"
+                                    target="_blank" rel="noopener noreferrer" class="btn-code">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                        <polyline points="14 2 14 8 20 8" />
+                                        <line x1="16" y1="13" x2="8" y2="13" />
+                                        <line x1="16" y1="17" x2="8" y2="17" />
+                                    </svg>
+                                    Read README
+                                </a>
+                            </div>
+                            <p class="card-code-note">
+                                Code: <a href="https://gist.github.com/GvdDool/91382372f992466b39f59814b4bd17e8"
+                                    target="_blank" rel="noopener noreferrer">View Notebook Gist</a>
+                                <span>(warning: long code)</span>
+                            </p>
+                            <details class="card-post-details">
+                                <summary>Read LinkedIn Post</summary>
+                                <div class="card-post-body">
+                                    <p><strong>Day 28 of <a href="https://www.linkedin.com/search/results/all/?keywords=%2330daymapchallenge&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#30DayMapChallenge</a>: Senses &mdash; Feeling</strong> &#x1F5FA;&#xFE0F;</p>
+                                    <p>How do you map a feeling? Instead of reducing urban green space to a single score, I built a dual-axis proof of concept comparing the greenery surrounding a block with whether you can sustain a quiet 30-minute walk from your doorstep.</p>
+                                    <p>&#x1F33F; <strong>Feeling a neighbourhood:</strong> What stood out across four European walkscapes (Bruges, Montpellier, Annecy, and a blind test in Arcueil-Cachan):</p>
+                                    <ul>
+                                        <li>The 30% block canopy rule is rarely met; even in green cities, it acts as the strict bottleneck</li>
+                                        <li>Quiet, connected pedestrian corridors bridge that gap, making Green Corridor Access the defining European pattern</li>
+                                        <li>Ground-truthing on streets you actually walk catches what global benchmarks miss &mdash; like <code>foot=no</code> highways vanishing from walk-only noise buffers</li>
+                                    </ul>
+                                    <p>Better late than never &mdash; mapping a feeling turned out to be one of the hardest prompts of the month, pulling together themes from Hexagons (Day 20), OpenStreetMap (Day 21), Networks (Day 24), Rasters (Day 29), and a preview of New Tool (Day 27); link to the full collection in the first comment.</p>
+                                    <p>Read the full write-up and explore the reproducible Python notebook in the article below &#x1F447;</p>
+                                    <p>Huge thanks to <a href="https://www.linkedin.com/in/cecil-konijnendijk-2038201/" target="_blank" rel="noopener noreferrer">Cecil Konijnendijk</a>, <a href="https://www.linkedin.com/in/juho-j%C3%A4ppinen-5a76851a1/" target="_blank" rel="noopener noreferrer">Juho J&auml;ppinen</a>, and <a href="https://www.linkedin.com/company/cities-forum/" target="_blank" rel="noopener noreferrer">CITIES FORUM</a> for the inspiration &mdash; and to <a href="https://www.linkedin.com/in/topi-tjukanov-86409093/" target="_blank" rel="noopener noreferrer">Topi Tjukanov</a> for orchestrating another rich year of <a href="https://www.linkedin.com/search/results/all/?keywords=%2330daymapchallenge&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#30DayMapChallenge</a>.</p>
+                                    <p>Follow me, <a href="https://www.linkedin.com/in/gvddool/" target="_blank" rel="noopener noreferrer">Gijs van den Dool</a>, for more on geospatial data, Earth observation, and environmental science.</p>
+                                    <p>
+                                        <a href="https://www.linkedin.com/search/results/all/?keywords=%23gis&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#GIS</a>
+                                        <a href="https://www.linkedin.com/search/results/all/?keywords=%23geospatial&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#Geospatial</a>
+                                        <a href="https://www.linkedin.com/search/results/all/?keywords=%23openstreetmap&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#OpenStreetMap</a>
+                                        <a href="https://www.linkedin.com/search/results/all/?keywords=%23urbangreening&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#UrbanGreening</a>
+                                        <a href="https://www.linkedin.com/search/results/all/?keywords=%2330daymapchallenge&amp;origin=HASH_TAG_FROM_FEED" target="_blank" rel="noopener noreferrer">#30DayMapChallenge</a>
+                                    </p>
+                                </div>
+                            </details>
+                        </div>
+                    </article>
+
+                    <!-- Day 27 Card -->
+                    <article class="gallery-card">
+                        <div class="card-image-wrap">
+                            <img src="day-27/Day27.jfif" alt="Day 27: RustGIS Manhattan Buffer" loading="lazy">
+                            <span class="card-badge">Day 27 &bull; New Tool</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">RustGIS: Browser-Based Spatial Analysis</h3>
+                            <p class="card-desc">Testing RustGIS (web.rustgis.app), an open-source GIS written in pure Rust running in the browser, to build a 1 km Manhattan buffer over USGS imagery with scriptable commands.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">New Tool</span>
+                                <span class="card-tag">RustGIS</span>
+                                <span class="card-tag">Web GIS</span>
+                                <span class="card-tag">Rust</span>
+                                <span class="card-tag">Open Source</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="day-27/Day27.jfif" target="_blank" class="btn-live">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                        <circle cx="8.5" cy="8.5" r="1.5" />
+                                        <polyline points="21 15 16 10 5 21" />
+                                    </svg>
+                                    View Image
+                                </a>
+                                <a href="https://web.rustgis.app" target="_blank" rel="noopener noreferrer"
+                                    class="btn-code">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <circle cx="12" cy="12" r="10" />
+                                        <line x1="2" y1="12" x2="22" y2="12" />
+                                        <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z" />
+                                    </svg>
+                                    Open Tool
+                                </a>
+                            </div>
+                            <details class="card-post-details">
+                                <summary>Read LinkedIn Post</summary>
+                                <div class="card-post-body">
+                                    <p><strong>Day 27 of #30DayMapChallenge: New Tool</strong> &#x1F5FA;&#xFE0F;</p>
+                                    <p>I took RustGIS for a spin today. It's an open-source GIS written in pure Rust, and it runs in the browser at <a href="https://web.rustgis.app" target="_blank" rel="noopener noreferrer">web.rustgis.app</a>, so I had a 1 km buffer around Manhattan over USGS imagery without launching a heavy desktop GUI in seconds, and rebuilding the map (used in day 18) was a walk in the park.</p>
+                                    <p><strong>What stood out:</strong></p>
+                                    <ul>
+                                        <li>A modern interface with a ribbon (Home, Data, Style, Analyze&hellip;) that anyone coming from ArcGIS or QGIS will find familiar</li>
+                                        <li>An AI Assistant built in (v0.8.0 now lets it see your map), and every action is a command you can script</li>
+                                        <li>Fully open source and community-driven (300+ PRs from 20 contributors in this release)</li>
+                                    </ul>
+                                    <p>Open, community-built tools are how geospatial operations reach more people. I'll be following this project closely, especially how reliable and stable the AI-driven processes are and whether the techniques are applied correctly. AI can do a lot, but it also makes mistakes, and in spatial analysis, those need to be caught early.</p>
+                                    <p>Thanks to Qiusheng Wu and the contributors &#x1F44F;</p>
+                                    <p>&#x1F517; <a href="https://web.rustgis.app" target="_blank" rel="noopener noreferrer">web.rustgis.app</a></p>
+                                    <p>Follow me, Gijs van den Dool, for more on geospatial data, Earth observation, and Environmental Science.</p>
+                                    <p>#GIS #Geospatial #OpenSource #Rust #RustGIS #30DayMapChallenge</p>
+                                </div>
+                            </details>
+                        </div>
+                    </article>
+
+                    <!-- Day 26 Card (Placeholder) -->
+                    <article class="gallery-card" style="border: 2px dashed var(--color-border); background: rgba(243, 241, 236, 0.35);">
+                        <div class="card-body">
+                            <span class="card-badge card-badge-inline">Day 26 &bull; Water</span>
+                            <h3 class="card-title">Water (Coming Soon)</h3>
+                            <p class="card-desc">Day 26 map entry &mdash; will be published shortly.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Water</span>
+                                <span class="card-tag">Coming Soon</span>
+                            </div>
+                            <div class="card-actions">
+                                <span class="btn-code" style="opacity: 0.6; cursor: not-allowed; pointer-events: none;">Publishing Soon</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Day 25 Card (Placeholder) -->
+                    <article class="gallery-card" style="border: 2px dashed var(--color-border); background: rgba(243, 241, 236, 0.35);">
+                        <div class="card-body">
+                            <span class="card-badge card-badge-inline">Day 25 &bull; Is this a map?</span>
+                            <h3 class="card-title">Is This a Map? (Coming Soon)</h3>
+                            <p class="card-desc">Day 25 map entry &mdash; will be published shortly.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Is this a map?</span>
+                                <span class="card-tag">Coming Soon</span>
+                            </div>
+                            <div class="card-actions">
+                                <span class="btn-code" style="opacity: 0.6; cursor: not-allowed; pointer-events: none;">Publishing Soon</span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Day 24 Card -->
+                    <article class="gallery-card">
+                        <div class="card-image-wrap">
+                            <img src="day-28/images/F03-pedestrian-walkscape-isochrone.png"
+                                alt="Day 24: 45-Minute Pedestrian Walkscape Isochrone" loading="lazy">
+                            <span class="card-badge">Day 24 &bull; Networks</span>
+                        </div>
+                        <div class="card-body">
+                            <h3 class="card-title">45-Minute Pedestrian Walkscape (see Day 28)</h3>
+                            <p class="card-desc">Dijkstra pedestrian walkscape isochrone (4 km/h) radiating from Station Brugge across 26,506 directed street edges using OSMnx and NetworkX.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Networks</span>
+                                <span class="card-tag">OSMnx</span>
+                                <span class="card-tag">NetworkX</span>
+                                <span class="card-tag">Isochrone</span>
+                            </div>
+                            <div class="card-actions">
+                                <a href="day-28/images/F03-pedestrian-walkscape-isochrone.png" target="_blank"
+                                    class="btn-live">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                        <circle cx="8.5" cy="8.5" r="1.5" />
+                                        <polyline points="21 15 16 10 5 21" />
+                                    </svg>
+                                    View Image
+                                </a>
+                                <a href="https://github.com/GvdDool/GvdDool.github.io/blob/main/projects/30dayMapChallenge-2026/day-28/README.md"
+                                    target="_blank" rel="noopener noreferrer" class="btn-code">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                        <polyline points="14 2 14 8 20 8" />
+                                        <line x1="16" y1="13" x2="8" y2="13" />
+                                        <line x1="16" y1="17" x2="8" y2="17" />
+                                    </svg>
+                                    Read README
+                                </a>
+                            </div>
+                            <p class="card-code-note">
+                                Code: <a href="https://gist.github.com/GvdDool/91382372f992466b39f59814b4bd17e8"
+                                    target="_blank" rel="noopener noreferrer">View Notebook Gist</a>
+                                <span>(warning: long code)</span>
+                            </p>
+                        </div>
+                    </article>
+
+                    <!-- Day 23 Card (Placeholder) -->
+                    <article class="gallery-card" style="border: 2px dashed var(--color-border); background: rgba(243, 241, 236, 0.35);">
+                        <div class="card-body">
+                            <span class="card-badge card-badge-inline">Day 23 &bull; Senses: Taste</span>
+                            <h3 class="card-title">Senses: Taste (Coming Soon)</h3>
+                            <p class="card-desc">Day 23 map entry &mdash; will be published shortly.</p>
+                            <div class="card-tags">
+                                <span class="card-tag">Senses: Taste</span>
+                                <span class="card-tag">Coming Soon</span>
+                            </div>
+                            <div class="card-actions">
+                                <span class="btn-code" style="opacity: 0.6; cursor: not-allowed; pointer-events: none;">Publishing Soon</span>
+                            </div>
+                        </div>
+                    </article>
 
                     <!-- Day 22 Card -->
                     <article class="gallery-card">
@@ -286,47 +674,101 @@
                         </div>
                     </article>
 
-                    <!-- Day 21 Card (In Progress Placeholder) -->
-                    <article class="gallery-card" style="border: 2px dashed var(--color-border); background: rgba(243, 241, 236, 0.35);">
-                        <div class="card-image-wrap" style="display: flex; align-items: center; justify-content: center; background: #0B0F19; position: relative;">
+                    <!-- Day 21 Card -->
+                    <article class="gallery-card">
+                        <div class="card-image-wrap">
+                            <img src="day-21/Day21.jfif" alt="Day 21: A Missing Map in the Mapping Challenge"
+                                loading="lazy">
                             <span class="card-badge">Day 21 &bull; OpenStreetMap</span>
-                            <div style="text-align: center; color: var(--color-text-secondary); opacity: 0.7;">
-                                <span style="font-size: 2.5rem; display: block; margin-bottom: 0.25rem;">⏳</span>
-                                <span style="font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;">In Progress</span>
-                            </div>
                         </div>
                         <div class="card-body">
-                            <h3 class="card-title">OpenStreetMap (Coming Soon)</h3>
-                            <p class="card-desc">Day 21 map experiment in progress &mdash; will be published shortly.</p>
+                            <h3 class="card-title">A Missing Map in the Mapping Challenge</h3>
+                            <p class="card-desc">Retrospective across the collection showing how 14 of 26 published maps (54%) are powered by OpenStreetMap&mdash;from wildfire response, Parisian urban form, and Manhattan walksheds to the Day 28 dual-axis walkscape stack (Days 20, 24, 28 &amp; 29).</p>
                             <div class="card-tags">
                                 <span class="card-tag">OpenStreetMap</span>
-                                <span class="card-tag">In Progress</span>
+                                <span class="card-tag">Overpass API</span>
+                                <span class="card-tag">OSMnx</span>
+                                <span class="card-tag">Open Data</span>
                             </div>
                             <div class="card-actions">
-                                <span class="btn-code" style="opacity: 0.6; cursor: not-allowed; pointer-events: none;">Publishing Soon</span>
+                                <a href="day-21/Day21.jfif" target="_blank" class="btn-live">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                        <circle cx="8.5" cy="8.5" r="1.5" />
+                                        <polyline points="21 15 16 10 5 21" />
+                                    </svg>
+                                    View Image
+                                </a>
                             </div>
+                            <details class="card-post-details">
+                                <summary>Read LinkedIn Post</summary>
+                                <div class="card-post-body">
+                                    <p><strong>#30DayMapChallenge &mdash; Day 21: A Missing Map in the Mapping Challenge</strong> &#x1F5FA;&#xFE0F;</p>
+                                    <p>Today's topic is OpenStreetMap, but instead of building a one-off map just for today, I looked back at my repository. Turns out: 10 out of my 22 maps so far (45% [by November 21]) are already powered by OpenStreetMap data.</p>
+                                    <p>Rather than treating OSM as a single prompt, it has been the (analytical) backbone across the entire challenge:</p>
+                                    <ul>
+                                        <li>&#x1F1EB;&#x1F1F7; &#x1F525; <strong>Saumos Wildfire (Days 01&ndash;03):</strong> 3 maps on emergency fire response using Overpass &amp; OSMnx for towers, firebreaks, and response isochrones.</li>
+                                        <li>&#x1F1EB;&#x1F1F7; &#x1F303; <strong>Paris Urban Matrix (Days 07&ndash;09 &amp; 14):</strong> 4 maps on Parisian form, night light emissions, car-free transit, density thresholds, and a 1:1 Borgesian cartographic representation.</li>
+                                        <li>&#x1F1FA;&#x1F1F3; &#x1F91D; <strong>Nigeria &amp; Cameroon (Day 16):</strong> 1 map supporting UN Mappers and the HOT Tasking Manager via live Overpass queries for roads and villages.</li>
+                                        <li>&#x1F1FA;&#x1F1F8; &#x1F6B6; <strong>Manhattan (Day 18):</strong> 1 map modelling walking sheds to 843 subway entrances to identify transit deserts via OSMnx.</li>
+                                        <li>&#x1F1F3;&#x1F1F1; &#x2615; <strong>Utrecht (Day 19):</strong> 1 map integrating canal waterways and road grids under an atmospheric Gaussian coffee roasting plume.</li>
+                                    </ul>
+                                    <p>Open-access geospatial data maintained by a global community of volunteers isn't just a theme for a day &mdash; it's infrastructure for open science and spatial analysis every single day.</p>
+                                    <p>Huge thanks to the global OpenStreetMap community and every contributor keeping the data current, and a shout-out to the Humanitarian OpenStreetMap Team for continuing to map the unmapped!</p>
+                                    <p>#GIS #OpenStreetMap #Python #DataVisualization #Cartography</p>
+                                </div>
+                            </details>
                         </div>
                     </article>
 
-                    <!-- Day 20 Card (In Progress Placeholder) -->
-                    <article class="gallery-card" style="border: 2px dashed var(--color-border); background: rgba(243, 241, 236, 0.35);">
-                        <div class="card-image-wrap" style="display: flex; align-items: center; justify-content: center; background: #0B0F19; position: relative;">
+                    <!-- Day 20 Card -->
+                    <article class="gallery-card">
+                        <div class="card-image-wrap">
+                            <img src="day-28/images/F05-H3-Resolution.png"
+                                alt="Day 20: H3 Resolution 10 Tessellation" loading="lazy">
                             <span class="card-badge">Day 20 &bull; Hexagons</span>
-                            <div style="text-align: center; color: var(--color-text-secondary); opacity: 0.7;">
-                                <span style="font-size: 2.5rem; display: block; margin-bottom: 0.25rem;">⏳</span>
-                                <span style="font-size: 0.8rem; letter-spacing: 0.05em; text-transform: uppercase;">In Progress</span>
-                            </div>
                         </div>
                         <div class="card-body">
-                            <h3 class="card-title">Hexagons (Coming Soon)</h3>
-                            <p class="card-desc">Day 20 map experiment in progress &mdash; will be published shortly.</p>
+                            <h3 class="card-title">H3 Resolution 10 Tessellation (see Day 28)</h3>
+                            <p class="card-desc">Geodesic Uber H3 Resolution 10 hexagonal mesh (~1.3&ndash;1.5 ha) over Bruges with &ge; 50% water-covered cells masked out before spatial green-supply scoring.</p>
                             <div class="card-tags">
                                 <span class="card-tag">Hexagons</span>
-                                <span class="card-tag">In Progress</span>
+                                <span class="card-tag">Uber H3</span>
+                                <span class="card-tag">Water Mask</span>
+                                <span class="card-tag">Python</span>
                             </div>
                             <div class="card-actions">
-                                <span class="btn-code" style="opacity: 0.6; cursor: not-allowed; pointer-events: none;">Publishing Soon</span>
+                                <a href="day-28/images/F05-H3-Resolution.png" target="_blank"
+                                    class="btn-live">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <rect x="3" y="3" width="18" height="18" rx="2" ry="2" />
+                                        <circle cx="8.5" cy="8.5" r="1.5" />
+                                        <polyline points="21 15 16 10 5 21" />
+                                    </svg>
+                                    View Image
+                                </a>
+                                <a href="https://github.com/GvdDool/GvdDool.github.io/blob/main/projects/30dayMapChallenge-2026/day-28/README.md"
+                                    target="_blank" rel="noopener noreferrer" class="btn-code">
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24"
+                                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                        stroke-linejoin="round">
+                                        <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                                        <polyline points="14 2 14 8 20 8" />
+                                        <line x1="16" y1="13" x2="8" y2="13" />
+                                        <line x1="16" y1="17" x2="8" y2="17" />
+                                    </svg>
+                                    Read README
+                                </a>
                             </div>
+                            <p class="card-code-note">
+                                Code: <a href="https://gist.github.com/GvdDool/91382372f992466b39f59814b4bd17e8"
+                                    target="_blank" rel="noopener noreferrer">View Notebook Gist</a>
+                                <span>(warning: long code)</span>
+                            </p>
                         </div>
                     </article>
 
@@ -1138,18 +1580,6 @@
                             </div>
                         </div>
                     </article>
-
-                    <!-- Upcoming Days Placeholder Card -->
-                    <div class="placeholder-card">
-                        <div class="placeholder-icon">🗺️</div>
-                        <h4 style="font-size: 1.15rem; margin-bottom: 0.5rem; color: var(--color-text-primary);">Days
-                            23–30 Coming Up</h4>
-                        <p style="font-size: 0.875rem; max-width: 260px; margin-bottom: 1rem;">Additional daily entries,
-                            live map scripts, and reproducible notebooks will be published here daily.</p>
-                        <span
-                            style="font-size: 0.75rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; color: var(--color-accent);">Challenge
-                            Ongoing</span>
-                    </div>
 
                 </div>
 
